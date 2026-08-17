@@ -46,7 +46,7 @@ $currentYear = date('Y');
 
   <section class="responsibility section split"><div><p class="eyebrow dark"><span></span> Responsible innovation</p><h2>Ambition, supported by evidence.</h2></div><div class="section-copy"><p class="lead">We believe transformative energy projects require disciplined engineering, independent validation and transparent project governance.</p><p>Onergize advances each opportunity through staged technical evaluation. Performance targets, site conditions, responsibilities and validation criteria are defined for the specific project before commercial deployment.</p></div></section>
 
-  <section class="contact" id="contact"><p class="eyebrow light"><span></span> Partnerships</p><h2>Let&apos;s build resilient<br>energy infrastructure.</h2><p>We welcome conversations with governments, utilities, investors and strategic engineering partners.</p><a class="button light-button" href="mailto:contact@onergize.com.br">Start a conversation <span>↗</span></a></section>
+  <section class="contact" id="contact"><p class="eyebrow light"><span></span> Partnerships</p><h2>Let&apos;s build resilient<br>energy infrastructure.</h2><p>We welcome conversations with governments, utilities, investors and strategic engineering partners.</p><a class="button light-button" href="mailto:gilmarcarvalho9@icloud.com">Start a conversation <span>↗</span></a></section>
 
   <footer><a class="brand official-brand footer-brand" href="#top"><img class="official-mark" src="assets/brand/onergize-mark.png" alt=""><img class="official-wordmark" src="assets/brand/onergize-wordmark.png" alt="Onergize"></a><p>Energy technology for a resilient future.</p><p>© <?= $currentYear ?> Onergize Energia Ltda.</p></footer>
 </main>

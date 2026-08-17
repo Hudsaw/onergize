@@ -1,6 +1,6 @@
-# Onergize Energy — versão PHP e JavaScript
+# Onergize Energy
 
-Versão independente do site institucional, preparada para hospedagens tradicionais com PHP.
+Site institucional para empresa Onergize.
 
 ## Arquivos
 
@@ -30,7 +30,7 @@ Envie todo o conteúdo da pasta para o diretório público da hospedagem, normal
 
 ## Antes de publicar
 
-- Confirmar o e-mail `contact@onergize.com.br`.
+- Confirmar o e-mail `gilmar@onergize.com`.
 - Conectar o domínio oficial.
 - Adicionar política de privacidade e cookies, quando aplicável.
 - Configurar formulário de contato, caso seja necessário receber mensagens além do link de e-mail.
